@@ -6,7 +6,7 @@
 *.webp
 
 # Generated previews
-output/**/preview.html
+articles/**/preview.html
 
 # Local/editor files
 .DS_Store
