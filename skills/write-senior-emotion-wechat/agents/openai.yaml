@@ -1,0 +1,4 @@
+interface:
+  display_name: "中老年情感公众号写作"
+  short_description: "根据对标文章生成适合中老年读者的原创情感公众号成稿"
+  default_prompt: "Use $write-senior-emotion-wechat to rewrite today’s reference into an original, publishable WeChat article."

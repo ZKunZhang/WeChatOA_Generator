@@ -1,0 +1,12 @@
+# Generated image assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Generated previews
+output/**/preview.html
+
+# Local/editor files
+.DS_Store
