@@ -61,6 +61,10 @@ description: Generate, rewrite, or batch-plan Chinese WeChat Official Account ar
 
 用户只要正文时，省略分析过程和多余说明。
 
+## 文件交付
+
+默认只落盘最终排版文件 `articles/YYYY-MM-DD/文章标题/article.html`。选题分析、任务书、初稿、审稿报告、来源清单、配图提示词及其他 YAML、JSON、Markdown 过程文件只在执行中使用，不保存。只有用户明确要求时，才额外交付过程文件或图片素材。
+
 ## 对标改写
 
 对标稿只用于提取选题、结构、节奏和情绪机制。不得复刻原句、段落顺序、人物细节或独特比喻。至少更换切入场景、核心论证和行动建议，使新稿能独立成立。

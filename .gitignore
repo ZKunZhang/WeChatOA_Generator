@@ -6,7 +6,23 @@
 *.webp
 
 # Generated previews
-articles/**/preview.html
+articles/**/*.html
+!articles/**/article.html
+
+# Intermediate article artifacts
+articles/**/article*.md
+articles/**/draft.md
+articles/**/brief.yaml
+articles/**/claims.yaml
+articles/**/assessment.yaml
+articles/**/sources.yaml
+articles/**/images.json
+articles/**/image-prompts.md
+articles/**/review-report.md
+
+# Local WeWrite state and logs
+.wewrite/
+*.log
 
 # Local/editor files
 .DS_Store
